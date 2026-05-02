@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(clasp --version)",
+      "Bash(clasp login *)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('Logged in as:', list\\(d.get\\('tokens',{}\\).keys\\(\\)\\)\\)\")",
+      "Bash(clasp push *)"
+    ]
+  }
+}
